@@ -75,31 +75,31 @@
     "sha": "sha256",
     "fallback": "Version",
     "all": "Tous les fichiers de la dernière version",
-    "note": "Quelques fonctions de la plateforme web restent désactivées tant que vous n’activez pas les fonctions expérimentales depuis la barre d’outils, ou que vous ne passez pas <code>--enable-experimental-web-platform-features</code> à <code>servoshell</code>.",
+    "note": "Quelques fonctions de la plateforme web restent désactivées tant que vous n’activez pas les fonctions expérimentales depuis la barre d’outils, ou que vous ne passez pas <code>--enable-experimental-web-platform-features</code> à <code>aether</code>.",
     "sections": [
       {
         "title": "Windows",
         "items": [
           "Lancez l’EXE pour l’installeur, ou décompressez le ZIP.",
-          "Démarrez <code>servoshell.exe</code> depuis le dossier installé ou l’archive décompressée."
+          "Démarrez <code>aether.exe</code> depuis le dossier installé ou l’archive décompressée."
         ]
       },
       {
         "title": "macOS",
         "items": [
           "Ouvrez le <code>.dmg</code> téléchargé.",
-          "Glissez <code>Servo.app</code> dans le dossier Applications. Les versions actuelles livrent encore le shell sous ce nom.",
+          "Glissez <code>Aether.app</code> dans le dossier Applications. Les versions actuelles livrent encore le shell sous ce nom.",
           "Lancez-le depuis Applications.",
-          "Si macOS indique que l’application provient d’un développeur non identifié, cliquez droit sur <code>Servo.app</code> puis choisissez Ouvrir.",
+          "Si macOS indique que l’application provient d’un développeur non identifié, cliquez droit sur <code>Aether.app</code> puis choisissez Ouvrir.",
           "Si cela échoue encore, ouvrez Réglages Système, puis Confidentialité et sécurité, et choisissez Ouvrir quand même.",
-          "Si macOS indique que l’application n’a pas été ouverte, fermez la fenêtre puis lancez <code>xattr -r -d com.apple.quarantine /Applications/Servo.app</code>."
+          "Si macOS indique que l’application n’a pas été ouverte, fermez la fenêtre puis lancez <code>xattr -r -d com.apple.quarantine /Applications/Aether.app</code>."
         ]
       },
       {
         "title": "Linux",
         "items": [
           "Décompressez l’archive avec <code>tar zxf aether-*-linux-gnu.tar.gz</code>.",
-          "Entrez dans le dossier extrait et lancez <code>./servoshell</code>.",
+          "Entrez dans le dossier extrait et lancez <code>./aether</code>.",
           "Si l’éditeur de liens ne trouve pas <code>libgstwebrtc-1.0.so.0</code>, installez les plugins GStreamer bad. Sur Debian et Ubuntu : <code>sudo apt install libgstreamer-plugins-bad1.0-0</code>.",
           "Les symboles WebRTC demandent GStreamer et gst-plugins-bad 1.16 ou plus récent.",
           "S’il manque <code>libunwind</code>, installez le paquet correspondant à votre distribution."
