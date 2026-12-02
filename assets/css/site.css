@@ -64,6 +64,8 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background:
     radial-gradient(1200px 480px at 80% -10%, rgba(36, 54, 199, 0.08), transparent 60%),
     radial-gradient(900px 420px at -10% 20%, rgba(15, 118, 110, 0.08), transparent 55%),
@@ -400,6 +402,8 @@ code {
   padding: 0.08em 0.35em;
   border-radius: 0.3rem;
 }
+
+main { flex: 1 0 auto; }
 
 .site-footer {
   margin-top: 3rem;
