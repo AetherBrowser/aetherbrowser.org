@@ -28,6 +28,7 @@
   "home": {
     "title": "Aether Browser — un navigateur ultra-léger construit sur Servo",
     "description": "Aether est un navigateur web ultra-léger construit sur Servo, conçu pour donner une seconde vie au matériel ancien.",
+    "keywords": "Aether Browser, navigateur léger, Servo, vieux matériel, peu de mémoire, sans télémétrie, open source",
     "h1": "Donnez une seconde vie à votre ancien matériel.",
     "lede": "Aether est un navigateur web ultra-léger construit sur le moteur Servo. Il vise à rester vif sur les machines que les navigateurs plus lourds ralentissent.",
     "cta_download": "Télécharger",
@@ -65,6 +66,7 @@
   "download": {
     "title": "Télécharger — Aether Browser",
     "description": "Téléchargez la dernière version d’Aether pour Windows, macOS, Linux, Android ou OpenHarmony.",
+    "keywords": "télécharger Aether Browser, Windows, macOS, Linux, Android, OpenHarmony",
     "h1": "Télécharger",
     "intro_before": "Ces versions permettent d’essayer Aether et de",
     "report": "signaler des problèmes",
@@ -118,6 +120,7 @@
   "about": {
     "title": "À propos d’Aether — Aether Browser",
     "description": "Aether est un navigateur web ultra-léger construit sur Servo, conçu pour donner une seconde vie au matériel ancien.",
+    "keywords": "à propos d’Aether, navigateur Servo, navigateur léger, open source",
     "h1": "À propos d’Aether",
     "intro": "Aether est un navigateur web ultra-léger construit sur le moteur Servo. Il vise à rester vif sur les machines que les navigateurs plus lourds ralentissent.",
     "points": [
@@ -130,6 +133,7 @@
   "governance": {
     "title": "Gouvernance — Aether Browser",
     "description": "Comment le projet Aether Browser est mené : le travail se fait au grand jour, dans les dépôts.",
+    "keywords": "gouvernance Aether, projet open source, dépôts",
     "h1": "Gouvernance",
     "intro": "Aether se développe en public. Il n’y a pas de conseil à part ni de canal de décision privé.",
     "points": [
@@ -141,6 +145,7 @@
   "contact": {
     "title": "Contact — Aether Browser",
     "description": "Écrivez au projet Aether Browser via les discussions GitHub, les tickets ou la feuille de route publique.",
+    "keywords": "contact Aether Browser, GitHub, tickets, feuille de route",
     "h1": "Contact",
     "intro": "Aether n’a pas de guichet de support à part. Les questions, les bogues et les idées vont dans les dépôts publics.",
     "cards": {
@@ -169,6 +174,7 @@
   "contributing": {
     "title": "Contribuer — Aether Browser",
     "description": "Comment signaler un bogue et envoyer un correctif à Aether Browser.",
+    "keywords": "contribuer à Aether, bogue, correctif, open source",
     "h1": "Contribuer",
     "intro": "Aether est développé au grand jour. Les signalements et les correctifs sont les bienvenus sur le dépôt.",
     "points": [
@@ -182,6 +188,7 @@
   "coc": {
     "title": "Code de conduite — Aether Browser",
     "description": "Le code de conduite des dépôts et des espaces officiels d’Aether Browser.",
+    "keywords": "code de conduite Aether, communauté",
     "h1": "Code de conduite",
     "paragraphs": [
       "Le projet Servo suit le <a href=\"https://www.rust-lang.org/policies/code-of-conduct\">code de conduite de Rust</a>, avec les différences ci-dessous.",

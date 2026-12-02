@@ -138,6 +138,7 @@ def page_context(lang, messages, codes, names, page, downloads, contacts, prefix
             "prefix": prefix,
             "title": lookup(messages, f"{page}.title"),
             "description": lookup(messages, f"{page}.description"),
+            "keywords": lookup(messages, f"{page}.keywords"),
             "href_home": href(lang, "home", prefix),
             "href_download": href(lang, "download", prefix),
             "href_about": href(lang, "about", prefix),
@@ -180,6 +181,69 @@ def page_context(lang, messages, codes, names, page, downloads, contacts, prefix
         {**messages["contact"]["cards"][item["id"]], "url": item["url"]} for item in contacts
     ]
     return ctx
+
+
+def write_seo(output, codes):
+    urls = []
+    for page in PAGES:
+        alternates = "".join(
+            f'\n    <xhtml:link rel="alternate" hreflang="{code}" href="{SITE}{href(code, page, "")}"/>'
+            for code in codes
+        )
+        alternates += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>'
+        for code in codes:
+            loc = SITE + href(code, page, "")
+            urls.append(
+                "  <url>\n"
+                f"    <loc>{loc}</loc>{alternates}\n"
+                "  </url>"
+            )
+    sitemap = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "\n".join(urls)
+        + "\n</urlset>\n"
+    )
+    (output / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (output / "robots.txt").write_text(
+        "User-agent: *\n"
+        "Allow: /\n"
+        "\n"
+        f"Sitemap: {SITE}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    lines = [
+        "# Aether Browser",
+        "",
+        "> Aether is an application browser built on the Servo engine.",
+        "",
+        "The site is available in English, French, and German. "
+        "Language gates at the root of each path are not content pages.",
+        "",
+        "## Pages",
+        "",
+    ]
+    labels = {
+        "home": "Home",
+        "download": "Download",
+        "about": "About",
+        "governance": "Governance",
+        "contact": "Contact",
+        "contributing": "Contributing",
+        "coc": "Code of conduct",
+    }
+    for page in PAGES:
+        lines.append(f"- [{labels[page]}]({SITE}{href(FALLBACK, page, '')})")
+    lines += [
+        "",
+        "## Also",
+        "",
+        "- [Servo book](https://book.aetherbrowser.org/)",
+        "- [Source](https://github.com/AetherBrowser/aether)",
+        "",
+    ]
+    (output / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
 def copy_assets(output):
@@ -242,6 +306,7 @@ def main():
             },
         )
         (folder / "index.html").write_text(html, encoding="utf-8")
+    write_seo(output, codes)
     copy_assets(output)
     print("wrote", ", ".join(codes), "to", output)
 
