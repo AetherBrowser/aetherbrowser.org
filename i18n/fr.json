@@ -27,7 +27,6 @@
   "home": {
     "title": "Aether Browser — un navigateur ultra-léger construit sur Servo",
     "description": "Aether est un navigateur web ultra-léger construit sur Servo, conçu pour donner une seconde vie au matériel ancien.",
-    "eyebrow": "Construit sur Servo",
     "h1": "Donnez une seconde vie à votre ancien matériel.",
     "lede": "Aether est un navigateur web ultra-léger construit sur le moteur Servo. Il vise à rester vif sur les machines que les navigateurs plus lourds ralentissent.",
     "cta_download": "Télécharger",
@@ -38,7 +37,7 @@
     "features": [
       {
         "title": "Empreinte légère",
-        "body": "Aether cherche à consommer une fraction de la mémoire et du processeur des navigateurs fondés sur Chromium ou Gecko."
+        "body": "Aether cherche à consommer une fraction de la mémoire et du processeur des autres navigateurs."
       },
       {
         "title": "Servo en dessous",
@@ -122,7 +121,7 @@
     "intro": "Aether est un navigateur web ultra-léger construit sur le moteur Servo. Il vise à rester vif sur les machines que les navigateurs plus lourds ralentissent.",
     "points": [
       "Le rendu vient de Servo, un moteur parallèle écrit en Rust.",
-      "L’objectif est une empreinte mémoire et processeur plus petite que celle des navigateurs fondés sur Chromium ou Gecko.",
+      "L’objectif est une empreinte mémoire et processeur plus petite que celle des autres navigateurs.",
       "Il n’y a pas de télémétrie. Des versions sont publiées pour Windows, macOS, Linux, Android et OpenHarmony.",
       "Le navigateur est sous licence MPL-2.0."
     ]

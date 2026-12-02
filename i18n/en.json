@@ -27,7 +27,6 @@
   "home": {
     "title": "Aether Browser — an ultra-lightweight browser built on Servo",
     "description": "Aether is an ultra-lightweight web browser built on Servo, made to give older hardware a second life.",
-    "eyebrow": "Built on Servo",
     "h1": "Give older hardware a second life.",
     "lede": "Aether is an ultra-lightweight web browser built on the Servo engine. It is meant to stay quick on machines that struggle with heavier browsers.",
     "cta_download": "Download",
@@ -38,7 +37,7 @@
     "features": [
       {
         "title": "Light footprint",
-        "body": "Aether aims to use a fraction of the memory and CPU of Chromium- and Gecko-based browsers."
+        "body": "Aether aims to use a fraction of the memory and CPU of other browsers."
       },
       {
         "title": "Servo underneath",
@@ -122,7 +121,7 @@
     "intro": "Aether is an ultra-lightweight web browser built on the Servo engine. It is meant to stay quick on machines that struggle with heavier browsers.",
     "points": [
       "Rendering comes from Servo, a parallel browser engine written in Rust.",
-      "The aim is a smaller memory and CPU footprint than Chromium- and Gecko-based browsers.",
+      "The aim is a smaller memory and CPU footprint than other browsers.",
       "There is no telemetry. Releases are published for Windows, macOS, Linux, Android, and OpenHarmony.",
       "The browser is licensed under MPL-2.0."
     ]
