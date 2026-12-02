@@ -1,0 +1,196 @@
+{
+  "name": "Deutsch",
+  "nav": {
+    "label": "Hauptnavigation",
+    "skip": "Zum Inhalt",
+    "lang_label": "Sprachen",
+    "download": "Herunterladen",
+    "about": "Über",
+    "about_aether": "Über Aether",
+    "governance": "Governance",
+    "contact": "Kontakt",
+    "involved": "Mitmachen",
+    "contributing": "Beitragen",
+    "servo_book": "Servo-Buch",
+    "coc": "Verhaltenskodex",
+    "theme": "Farbschema",
+    "theme_light": "Hell",
+    "theme_dark": "Dunkel",
+    "theme_system": "System",
+    "github": "GitHub"
+  },
+  "footer": {
+    "blurb": "Ein ultraleichter Webbrowser auf Basis von Servo.",
+    "copy": "© 2026 Die Entwickler von Aether Browser.",
+    "servo": "Servo ist ein eigenes Projekt."
+  },
+  "home": {
+    "title": "Aether Browser — ein ultraleichter Browser auf Basis von Servo",
+    "description": "Aether ist ein ultraleichter Webbrowser auf Basis von Servo, gedacht, um älterer Hardware ein zweites Leben zu geben.",
+    "eyebrow": "Auf Basis von Servo",
+    "h1": "Geben Sie älterer Hardware ein zweites Leben.",
+    "lede": "Aether ist ein ultraleichter Webbrowser auf Basis der Servo-Engine. Er soll auf Rechnern flott bleiben, auf denen schwerere Browser ins Stocken geraten.",
+    "cta_download": "Herunterladen",
+    "cta_source": "Quelltext ansehen",
+    "stage_title": "Ein ruhigeres Browserfenster.",
+    "stage_body": "Weniger Speicher, keine Telemetrie, und darunter die in Rust geschriebene Servo-Engine.",
+    "features_title": "Warum Aether",
+    "features": [
+      {
+        "title": "Geringer Bedarf",
+        "body": "Aether soll nur einen Bruchteil des Speichers und der CPU von Browsern auf Chromium- oder Gecko-Basis verbrauchen."
+      },
+      {
+        "title": "Servo darunter",
+        "body": "Das Rendering kommt von Servo, einer parallelen Browser-Engine in Rust."
+      },
+      {
+        "title": "Auch für ältere Rechner",
+        "body": "Laptops, Desktop-PCs und kleine Boards, die am modernen Web ersticken, bekommen eine neue Chance."
+      },
+      {
+        "title": "Keine Telemetrie",
+        "body": "Es geht um schnellen Zugang zum Web, ohne einen Stapel von Hintergrunddiensten."
+      },
+      {
+        "title": "Versionen",
+        "body": "Fertige Versionen für Windows, macOS, Linux, Android und OpenHarmony."
+      },
+      {
+        "title": "Open Source",
+        "body": "Der Browser steht unter der Lizenz MPL-2.0. Fehlerberichte und Patches sind willkommen."
+      }
+    ]
+  },
+  "download": {
+    "title": "Herunterladen — Aether Browser",
+    "description": "Laden Sie die neueste Aether-Version für Windows, macOS, Linux, Android oder OpenHarmony herunter.",
+    "h1": "Herunterladen",
+    "intro_before": "Diese Versionen sind ein Weg, Aether auszuprobieren und",
+    "report": "Fehler zu melden",
+    "intro_mid": "ohne",
+    "build": "selbst zu bauen",
+    "intro_after": "Lassen Sie Bankgeschäfte und andere sensible Konten in einem ausgereiften Browser.",
+    "date": "Neueste Version: {date}.",
+    "suggest": "Dieser Rechner",
+    "sha": "sha256",
+    "fallback": "Version",
+    "all": "Alle Dateien der neuesten Version",
+    "note": "Einige Funktionen der Webplattform bleiben aus, bis Sie experimentelle Funktionen über die Symbolleiste einschalten oder <code>--enable-experimental-web-platform-features</code> an <code>servoshell</code> übergeben.",
+    "sections": [
+      {
+        "title": "Windows",
+        "items": [
+          "Starten Sie die EXE für den Installer, oder entpacken Sie das ZIP.",
+          "Starten Sie <code>servoshell.exe</code> aus dem installierten Ordner oder dem entpackten Archiv."
+        ]
+      },
+      {
+        "title": "macOS",
+        "items": [
+          "Öffnen Sie die heruntergeladene <code>.dmg</code>.",
+          "Ziehen Sie <code>Servo.app</code> in den Ordner Programme. Aktuelle Versionen liefern die Shell noch unter diesem Namen.",
+          "Starten Sie sie aus Programme.",
+          "Wenn macOS meldet, dass die App von einem nicht verifizierten Entwickler stammt, klicken Sie mit der rechten Maustaste auf <code>Servo.app</code> und wählen Sie Öffnen.",
+          "Wenn das weiterhin scheitert, öffnen Sie die Systemeinstellungen, dann Datenschutz &amp; Sicherheit, und wählen Sie Dennoch öffnen.",
+          "Wenn macOS meldet, dass die App nicht geöffnet wurde, schließen Sie den Dialog und führen Sie <code>xattr -r -d com.apple.quarantine /Applications/Servo.app</code> aus."
+        ]
+      },
+      {
+        "title": "Linux",
+        "items": [
+          "Entpacken Sie das Archiv mit <code>tar zxf aether-*-linux-gnu.tar.gz</code>.",
+          "Wechseln Sie in das entpackte Verzeichnis und starten Sie <code>./servoshell</code>.",
+          "Wenn der dynamische Linker <code>libgstwebrtc-1.0.so.0</code> nicht findet, installieren Sie die GStreamer-Bad-Plugins. Unter Debian und Ubuntu: <code>sudo apt install libgstreamer-plugins-bad1.0-0</code>.",
+          "WebRTC-Symbole brauchen GStreamer und gst-plugins-bad 1.16 oder neuer.",
+          "Wenn <code>libunwind</code> fehlt, installieren Sie das Paket Ihrer Distribution."
+        ]
+      },
+      {
+        "title": "Android und OpenHarmony",
+        "items": [
+          "Installieren Sie <code>aether-aarch64-android.apk</code> auf einem arm64-Gerät.",
+          "Die OpenHarmony-Datei ist die native <code>.so</code> für eingebettete Ziele, kein Desktop-Installer."
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "Über Aether — Aether Browser",
+    "description": "Aether ist ein ultraleichter Webbrowser auf Basis von Servo, gedacht, um älterer Hardware ein zweites Leben zu geben.",
+    "h1": "Über Aether",
+    "intro": "Aether ist ein ultraleichter Webbrowser auf Basis der Servo-Engine. Er soll auf Rechnern flott bleiben, auf denen schwerere Browser ins Stocken geraten.",
+    "points": [
+      "Das Rendering kommt von Servo, einer parallelen Browser-Engine in Rust.",
+      "Das Ziel ist ein geringerer Speicher- und CPU-Bedarf als bei Browsern auf Chromium- oder Gecko-Basis.",
+      "Es gibt keine Telemetrie. Versionen erscheinen für Windows, macOS, Linux, Android und OpenHarmony.",
+      "Der Browser steht unter der Lizenz MPL-2.0."
+    ]
+  },
+  "governance": {
+    "title": "Governance — Aether Browser",
+    "description": "Wie das Projekt Aether Browser geführt wird: die Arbeit geschieht öffentlich, in den Repositories.",
+    "h1": "Governance",
+    "intro": "Aether wird offen entwickelt. Es gibt kein separates Gremium und keinen privaten Entscheidungskanal.",
+    "points": [
+      "Fehler, Vorschläge und Fragen gehören in die öffentlichen Issues und Discussions.",
+      "Woran das Projekt arbeitet, steht auf der öffentlichen Roadmap.",
+      "Der Quelltext steht unter der Lizenz MPL-2.0. Patches werden im Repository geprüft."
+    ]
+  },
+  "contact": {
+    "title": "Kontakt — Aether Browser",
+    "description": "Sprechen Sie das Projekt Aether Browser über GitHub Discussions, Issues oder die öffentliche Roadmap an.",
+    "h1": "Kontakt",
+    "intro": "Aether hat keinen eigenen Support-Schalter. Fragen, Fehler und Ideen gehen in die öffentlichen Repositories.",
+    "cards": {
+      "discussions": {
+        "title": "Discussions",
+        "body": "Fragen, Rückmeldungen und Ideen.",
+        "link": "Discussions öffnen"
+      },
+      "issues": {
+        "title": "Issues",
+        "body": "Fehler und konkrete Probleme mit dem Browser.",
+        "link": "Issues öffnen"
+      },
+      "roadmap": {
+        "title": "Roadmap",
+        "body": "Woran das Projekt arbeitet, offen einsehbar.",
+        "link": "Board ansehen"
+      },
+      "source": {
+        "title": "Quelltext",
+        "body": "Der Browser selbst, lizenziert unter MPL-2.0.",
+        "link": "Code durchsuchen"
+      }
+    }
+  },
+  "contributing": {
+    "title": "Beitragen — Aether Browser",
+    "description": "Wie Fehler gemeldet und Patches an Aether Browser geschickt werden.",
+    "h1": "Beitragen",
+    "intro": "Aether wird offen entwickelt. Fehlermeldungen und Patches sind im Repository willkommen.",
+    "points": [
+      "Melden Sie Fehler und schlagen Sie Änderungen in den <a href=\"https://github.com/AetherBrowser/aether/issues\">öffentlichen Issues</a> vor.",
+      "Schicken Sie Patches als Pull Requests an <a href=\"https://github.com/AetherBrowser/aether\">das Repository</a>. Die Prüfung findet dort statt.",
+      "Arbeit an der Servo-Engine selbst ist im <a href=\"https://book.servo.org/\">Servo-Buch</a> beschrieben."
+    ],
+    "conduct_before": "Die Mitarbeit folgt dem",
+    "conduct_link": "Verhaltenskodex"
+  },
+  "coc": {
+    "title": "Verhaltenskodex — Aether Browser",
+    "description": "Der Verhaltenskodex für die Repositories und offiziellen Orte von Aether Browser.",
+    "h1": "Verhaltenskodex",
+    "paragraphs": [
+      "Das Servo-Projekt folgt dem <a href=\"https://www.rust-lang.org/policies/code-of-conduct\">Verhaltenskodex von Rust</a>, mit den Unterschieden unten.",
+      "Unser Verhaltenskodex gilt für die <a href=\"https://github.com/aetherbrowser\">GitHub-Repositories</a> und alle offiziellen Orte von Aether Browser, nicht für das Rust-Projekt.",
+      "Wenn Sie inakzeptables Verhalten erleben oder beobachten, oder bei anderen Anliegen, benachrichtigen Sie bitte eine der genannten Kontaktpersonen:"
+    ],
+    "contacts": [
+      "Axel Battigelli (he/him) <a href=\"mailto:axel.battigelli@epitech.eu\">axel.battigelli@epitech.eu</a>",
+      "Corentin Bergaentzle (he/him) <a href=\"mailto:corentin.brgaentzle@epitech.eu\">corentin.brgaentzle@epitech.eu</a>"
+    ]
+  }
+}

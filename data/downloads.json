@@ -1,0 +1,10 @@
+[
+  {"platform": "windows", "label": "Windows EXE", "file": "aether-x86_64-windows-msvc.exe"},
+  {"platform": "", "label": "Windows ZIP", "file": "aether-x86_64-windows-msvc.zip"},
+  {"platform": "", "label": "macOS (x64)", "file": "aether-x86_64-apple-darwin.dmg"},
+  {"platform": "mac-arm", "label": "macOS (aarch64)", "file": "aether-aarch64-apple-darwin.dmg"},
+  {"platform": "linux-x64", "label": "Linux (x64)", "file": "aether-x86_64-linux-gnu.tar.gz"},
+  {"platform": "linux-arm", "label": "Linux (aarch64)", "file": "aether-aarch64-linux-gnu.tar.gz"},
+  {"platform": "android", "label": "Android (aarch64)", "file": "aether-aarch64-android.apk"},
+  {"platform": "ohos", "label": "OpenHarmony (aarch64)", "file": "aether-aarch64-linux-ohos.so"}
+]
