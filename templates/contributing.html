@@ -1,0 +1,8 @@
+    <section class="page-head wrap">
+      <h1>{{contributing.h1}}</h1>
+      <p class="page-intro">{{contributing.intro}}</p>
+      <ul class="prose-list">
+{{#each contributing.points}}        <li>{{.}}</li>
+{{/each}}        <li>{{contributing.conduct_before}} <a href="{{href_coc}}">{{contributing.conduct_link}}</a>.</li>
+      </ul>
+    </section>

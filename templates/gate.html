@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-langs="{{langs}}" data-prefix="{{prefix}}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}}</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="{{prefix}}/assets/img/brand/aether-symbol-color-no-container.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="{{prefix}}/assets/css/site.css?v=6">
+    <script>
+      (function () {
+        var mode = localStorage.getItem("aether_theme");
+        if (mode !== "light" && mode !== "dark") mode = "system";
+        document.documentElement.setAttribute("data-theme", mode);
+      })();
+    </script>
+    <script src="{{prefix}}/assets/js/redirect.js"></script>
+</head>
+<body>
+  <main class="gate">
+    <div>
+      <img class="mark" src="{{prefix}}/assets/img/brand/aether-symbol-color-no-container.svg" alt="" style="margin-inline:auto">
+      <h1>Aether</h1>
+      <p>{{gate}}</p>
+      <div class="gate-links">
+{{#each languages}}        <a class="button {{button}}" href="{{href}}" lang="{{code}}" hreflang="{{code}}">{{name}}</a>
+{{/each}}      </div>
+    </div>
+  </main>
+</body>
+</html>

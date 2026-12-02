@@ -1,0 +1,23 @@
+    <section class="page-head wrap">
+      <h1>{{download.h1}}</h1>
+      <p class="page-intro">{{download.intro_before}} <a href="https://github.com/AetherBrowser/aether/issues">{{download.report}}</a> {{download.intro_mid}} <a href="https://github.com/AetherBrowser/aether#getting-started">{{download.build}}</a>. {{download.intro_after}}</p>
+      <p class="release-line" hidden data-release-date data-release-label="{{download.date}}"></p>
+      <ul class="download-grid">
+{{#each downloads}}        <li class="download-card"{{platform_attr}}>
+          <span class="suggest">{{suggest}}</span>
+          <a class="file" href="{{url}}">
+            <span class="file-name">{{label}}</span>
+            <span class="file-meta" data-asset="{{file}}">{{fallback}}</span>
+          </a>
+          <a class="sum" href="{{sha_url}}">{{sha}}</a>
+        </li>
+{{/each}}      </ul>
+      <p><a href="https://github.com/AetherBrowser/aether/releases/latest">{{download.all}}</a></p>
+    </section>
+    <section class="prose wrap">
+      <p class="note">{{download.note}}</p>
+{{#each download.sections}}      <h2>{{title}}</h2>
+      <ul>
+{{#each items}}        <li>{{.}}</li>
+{{/each}}      </ul>
+{{/each}}    </section>

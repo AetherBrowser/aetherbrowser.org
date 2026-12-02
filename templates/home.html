@@ -1,0 +1,25 @@
+    <section class="hero wrap">
+      <p class="eyebrow">{{home.eyebrow}}</p>
+      <h1>{{home.h1}}</h1>
+      <p class="lede">{{home.lede}}</p>
+      <div class="actions">
+        <a class="button primary" href="{{href_download}}">{{home.cta_download}}</a>
+        <a class="button ghost" href="https://github.com/AetherBrowser/aether">{{home.cta_source}}</a>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="stage-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="omnibox">aetherbrowser.org</span>
+        </div>
+        <div class="stage-body">
+          <strong>{{home.stage_title}}</strong>
+          <p>{{home.stage_body}}</p>
+        </div>
+      </div>
+    </section>
+    <section class="features wrap">
+      <h2>{{home.features_title}}</h2>
+      <ul class="feature-grid">
+{{#each home.features}}        <li class="feature"><h3>{{title}}</h3><p>{{body}}</p></li>
+{{/each}}      </ul>
+    </section>
