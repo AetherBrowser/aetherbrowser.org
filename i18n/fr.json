@@ -2,6 +2,7 @@
   "name": "Français",
   "nav": {
     "label": "Navigation principale",
+    "menu": "Menu",
     "skip": "Aller au contenu",
     "lang_label": "Langues",
     "download": "Télécharger",
