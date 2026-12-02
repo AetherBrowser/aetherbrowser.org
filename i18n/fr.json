@@ -11,7 +11,7 @@
     "contact": "Contact",
     "involved": "Participer",
     "contributing": "Contribuer",
-    "servo_book": "Livre Servo",
+    "servo_book": "Livre Aether",
     "coc": "Code de conduite",
     "theme": "Thème",
     "theme_light": "Clair",
@@ -174,7 +174,7 @@
     "points": [
       "Signalez les bogues et proposez des changements dans les <a href=\"https://github.com/AetherBrowser/aether/issues\">tickets publics</a>.",
       "Envoyez les correctifs en pull request sur <a href=\"https://github.com/AetherBrowser/aether\">le dépôt</a>. La revue se fait là.",
-      "Le travail sur le moteur Servo lui-même est documenté dans le <a href=\"https://book.servo.org/\">livre Servo</a>."
+      "Le travail sur le moteur Servo lui-même est documenté dans le <a href=\"https://book.aetherbrowser.org/\">livre Aether</a>."
     ],
     "conduct_before": "La participation suit le",
     "conduct_link": "code de conduite"

@@ -11,7 +11,7 @@
     "contact": "Kontakt",
     "involved": "Mitmachen",
     "contributing": "Beitragen",
-    "servo_book": "Servo-Buch",
+    "servo_book": "Aether-Buch",
     "coc": "Verhaltenskodex",
     "theme": "Farbschema",
     "theme_light": "Hell",
@@ -174,7 +174,7 @@
     "points": [
       "Melden Sie Fehler und schlagen Sie Änderungen in den <a href=\"https://github.com/AetherBrowser/aether/issues\">öffentlichen Issues</a> vor.",
       "Schicken Sie Patches als Pull Requests an <a href=\"https://github.com/AetherBrowser/aether\">das Repository</a>. Die Prüfung findet dort statt.",
-      "Arbeit an der Servo-Engine selbst ist im <a href=\"https://book.servo.org/\">Servo-Buch</a> beschrieben."
+      "Arbeit an der Servo-Engine selbst ist im <a href=\"https://book.aetherbrowser.org/\">Aether-Buch</a> beschrieben."
     ],
     "conduct_before": "Die Mitarbeit folgt dem",
     "conduct_link": "Verhaltenskodex"
