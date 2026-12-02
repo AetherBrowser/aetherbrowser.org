@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://aetherbrowser.org/de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/de/download/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/en/download/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/fr/download/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/de/about/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/fr/about/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/de/governance/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/governance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/governance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/governance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/en/governance/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/governance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/governance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/governance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/fr/governance/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/governance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/governance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/governance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/de/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/de/contributing/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/en/contributing/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/fr/contributing/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/contributing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/de/coc/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/coc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/coc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/coc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/en/coc/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/coc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/coc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/coc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+  <url>
+    <loc>https://aetherbrowser.org/fr/coc/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aetherbrowser.org/de/coc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aetherbrowser.org/en/coc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://aetherbrowser.org/fr/coc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aetherbrowser.org/"/>
+  </url>
+</urlset>
