@@ -1,0 +1,52 @@
+name: build-pr
+
+on:
+  pull_request:
+    branches:
+      - main
+
+env:
+  HEAD_REF: ${{ github.head_ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build
+        run: |
+          python3 scripts/build.py \
+            --output='_site/${{ env.HEAD_REF }}' \
+            --pathprefix='/${{ env.HEAD_REF }}/'
+          LC_TIME=C date > '_site/${{ env.HEAD_REF }}/.stamp'
+      - name: Deploy
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          keep_files: true
+      - name: Deploy link
+        run: |
+          echo "Preview link: https://aetherbrowser.org/${{ env.HEAD_REF }}/" >> $GITHUB_STEP_SUMMARY
+
+  add_preview_link:
+    runs-on: ubuntu-latest
+    name: Comment preview link in the PR
+    needs: build
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Comment PR
+        uses: thollander/actions-comment-pull-request@v2
+        with:
+          message: |
+            Preview link: https://aetherbrowser.org/${{ env.HEAD_REF }}/
