@@ -235,15 +235,6 @@ a:hover { color: var(--accent); }
 
 .hero { padding: 3.4rem 0 1.5rem; text-align: center; }
 
-.eyebrow {
-  margin: 0 0 0.9rem;
-  color: var(--tide);
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
 h1, h2, h3 { font-family: var(--serif); font-weight: 560; letter-spacing: -0.03em; line-height: 1.12; }
 
 h1 { margin: 0 auto 1rem; max-width: 18ch; font-size: clamp(2.6rem, 6vw, 4.4rem); }
