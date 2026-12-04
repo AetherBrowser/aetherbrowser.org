@@ -127,7 +127,8 @@
       "Das Rendering kommt von Servo, einer parallelen Browser-Engine in Rust.",
       "Das Ziel ist ein geringerer Speicher- und CPU-Bedarf als bei anderen Browsern.",
       "Es gibt keine Telemetrie. Versionen erscheinen für Windows, macOS, Linux, Android und OpenHarmony.",
-      "Der Browser steht unter der Lizenz MPL-2.0."
+      "Der Browser steht unter der Lizenz MPL-2.0.",
+      "Aether logo can be found at <a href=\"https://github.com/AetherBrowser/project/tree/main/logo\">Aether project repository on GitHub</a>."
     ]
   },
   "governance": {

@@ -127,7 +127,8 @@
       "Le rendu vient de Servo, un moteur parallèle écrit en Rust.",
       "L’objectif est une empreinte mémoire et processeur plus petite que celle des autres navigateurs.",
       "Il n’y a pas de télémétrie. Des versions sont publiées pour Windows, macOS, Linux, Android et OpenHarmony.",
-      "Le navigateur est sous licence MPL-2.0."
+      "Le navigateur est sous licence MPL-2.0.",
+      "Aether logo can be found at <a href=\"https://github.com/AetherBrowser/project/tree/main/logo\">Aether project repository on GitHub</a>."
     ]
   },
   "governance": {
